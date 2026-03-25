@@ -1,0 +1,130 @@
+.tabs {
+      display: flex;
+      gap: 4px;
+      margin-bottom: 24px;
+      border-bottom: 2px solid #e5e7eb;
+      padding-bottom: 0;
+    }
+
+    .tab-btn {
+      padding: 10px 20px;
+      border: none;
+      background: none;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      color: #6b7280;
+      cursor: pointer;
+      border-bottom: 3px solid transparent;
+      margin-bottom: -2px;
+      transition: all 0.15s;
+    }
+
+    .tab-btn.active {
+      color: #0f2342;
+      border-bottom-color: #0f2342;
+    }
+
+    .tab-btn:hover {
+      color: #0f2342;
+    }
+
+    .tab-pane {
+      display: none;
+    }
+
+    .tab-pane.active {
+      display: block;
+    }
+
+    .section-card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 1px 8px rgba(0, 0, 0, 0.06);
+      margin-bottom: 24px;
+    }
+
+    .section-card h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: #0f2342;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .badge-managed {
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 20px;
+      font-weight: 600;
+    }
+
+    .badge-managed.staff {
+      background: #dbeafe;
+      color: #1d4ed8;
+    }
+
+    .badge-managed.spta_officer {
+      background: #fef3c7;
+      color: #d97706;
+    }
+
+    .active-badge {
+      background: #dcfce7;
+      color: #16a34a;
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 20px;
+      font-weight: 700;
+    }
+
+    .delete-btn {
+      color: #dc2626;
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 8px;
+      border-radius: 6px;
+      transition: background 0.15s;
+    }
+
+    .delete-btn:hover {
+      background: #fef2f2;
+    }
+
+    .req-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 12px;
+    }
+
+    .req-card {
+      background: #f8faff;
+      border: 1px solid #dbeafe;
+      border-radius: 12px;
+      padding: 16px;
+    }
+
+    .req-card .req-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: #0f2342;
+      margin-bottom: 4px;
+    }
+
+    .req-card .req-meta {
+      font-size: 12px;
+      color: #6b7280;
+      margin-bottom: 8px;
+    }
+
+    .req-card .req-amount {
+      font-size: 20px;
+      font-weight: 800;
+      color: #0f2342;
+    }
