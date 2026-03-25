@@ -1,2 +1,3 @@
-<?php header('location: page/authenticate.php');
-exit;
+<?php 
+include './page/index.php' ; 
+?>
